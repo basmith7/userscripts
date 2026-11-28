@@ -10,6 +10,8 @@
 // @grant        GM_xmlhttpRequest
 // @connect      api.fxtwitter.com
 // @run-at       document-idle
+// @downloadURL  https://raw.githubusercontent.com/basmith7/userscripts/main/x-save-video.user.js
+// @updateURL    https://raw.githubusercontent.com/basmith7/userscripts/main/x-save-video.user.js
 // ==/UserScript==
 
 (function () {
